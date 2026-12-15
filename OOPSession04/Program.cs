@@ -20,6 +20,25 @@
             // It also helps in creating clear interfaces and contracts between different components of a system.
             #endregion
 
+            #region Q2 Abstract Classes vs. Interfaces
+
+            //a) What is the difference between an Abstract Class and an Interface?
+            // Answer: An [Abstract Class] is a class that cannot be instantiated and may contain both abstract methods
+            // (without implementation) and concrete methods (with implementation).
+            // An [Interface] is a contract that defines a set of methods that a class must implement,
+            // but it cannot contain any implementation details.
+
+            //b) When would you choose an Interface instead of an Abstract Class?
+            // Answer: You would choose an Interface instead of an Abstract Class when you want to define a contract that
+            // multiple classes can implement, regardless of their position in the class hierarchy.
+            // Interfaces are ideal for defining common behaviors that can be shared across unrelated classes,
+            // promoting flexibility and allowing for multiple inheritance of behavior.
+
+            //c) Can a class inherit from multiple abstract classes? Can it implement multiple interfaces? 
+            // Answer: No, a class cannot inherit from multiple abstract classes in most programming languages that support OOP,
+            // but it can implement multiple interfaces.
+            #endregion
+
         }
     }
 }
