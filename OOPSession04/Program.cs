@@ -52,6 +52,10 @@ namespace OOPSession04
             // b. Create one ExpressShipment
             DeliveryAddress expressAddress = new DeliveryAddress("Alexandria", "Corniche Rd", 15);
             ExpressShipment expressShipment = new ExpressShipment("SH002", "Urgent Documents", 1.5, 60M, expressAddress, 25M);
+
+            // c. Create one InternationalShipment
+            DeliveryAddress intlAddress = new DeliveryAddress("Berlin", "Unter den Linden", 77);
+            InternationalShipment internationalShipment = new InternationalShipment("Germany", 120M, "SH003", "Electronics", 4.0, 150M, intlAddress);
         }
     }
 }
