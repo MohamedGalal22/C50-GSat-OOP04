@@ -48,6 +48,10 @@ namespace OOPSession04
             DeliveryCenter center = new DeliveryCenter("Minya Hub");
             DeliveryAddress standardAddress = new DeliveryAddress("Cairo", "Tahrir St", 42);
             StandardShipment standardShipment = new StandardShipment("SH001", "Books", 3.5, 40M, standardAddress);
+
+            // b. Create one ExpressShipment
+            DeliveryAddress expressAddress = new DeliveryAddress("Alexandria", "Corniche Rd", 15);
+            ExpressShipment expressShipment = new ExpressShipment("SH002", "Urgent Documents", 1.5, 60M, expressAddress, 25M);
         }
     }
 }
