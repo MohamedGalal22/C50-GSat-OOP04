@@ -87,6 +87,19 @@ namespace OOPSession04
             {
                 DeliveryReport.PrintShipment(item);
             }
+
+            // i. Store the shipment objects in an IInsurable[] array and print their insurance values
+            IInsurable[] insurableShipments =
+            [
+                standardShipment,
+                expressShipment,
+                internationalShipment
+            ];
+
+            foreach (IInsurable item in insurableShipments)
+            {
+                DeliveryReport.PrintInsurance(item);
+            }
         }
     }
 }
