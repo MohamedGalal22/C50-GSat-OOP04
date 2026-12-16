@@ -65,7 +65,10 @@ namespace OOPSession04
             // e. Print all shipment details
             center.PrintAllShipments();
 
-
+            // f. Print the tracking status of every shipment
+            DeliveryReport.PrintShipment(standardShipment);
+            DeliveryReport.PrintShipment(expressShipment);
+            DeliveryReport.PrintShipment(internationalShipment);
         }
     }
 }
