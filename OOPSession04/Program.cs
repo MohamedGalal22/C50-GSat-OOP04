@@ -74,6 +74,19 @@ namespace OOPSession04
             DeliveryReport.PrintInsurance(standardShipment);
             DeliveryReport.PrintInsurance(expressShipment);
             DeliveryReport.PrintInsurance(internationalShipment);
+
+            // h. Store the shipment objects in an ITrackable[] array and print their tracking statuses
+            ITrackable[] trackableShipments =
+            [
+                standardShipment,
+                expressShipment,
+                internationalShipment
+            ];
+
+            foreach (ITrackable item in trackableShipments)
+            {
+                DeliveryReport.PrintShipment(item);
+            }
         }
     }
 }
