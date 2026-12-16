@@ -39,6 +39,9 @@
             // but it can implement multiple interfaces.
             #endregion
 
+            //Part 02 — Practical
+
+
         }
     }
 }

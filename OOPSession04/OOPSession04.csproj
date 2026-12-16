@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\OOPSession03\OOPSession03\OOPSession03.csproj" />
+    <ProjectReference Include="..\..\..\..\Session01\Asignment\OOPSession02\OOPSession02\OOPSession02.csproj" />
   </ItemGroup>
 
 </Project>
