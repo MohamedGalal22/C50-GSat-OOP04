@@ -61,6 +61,11 @@ namespace OOPSession04
             center.AddShipment(standardShipment);
             center.AddShipment(expressShipment);
             center.AddShipment(internationalShipment);
+
+            // e. Print all shipment details
+            center.PrintAllShipments();
+
+
         }
     }
 }
