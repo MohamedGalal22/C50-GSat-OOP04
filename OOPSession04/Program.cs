@@ -1,4 +1,6 @@
-﻿namespace OOPSession04
+﻿using OOPSession02;
+
+namespace OOPSession04
 {
     internal class Program
     {
@@ -41,7 +43,11 @@
 
             //Part 02 — Practical
 
-
+            // Main() Checklist
+            // a.Create one StandardShipment.
+            DeliveryCenter center = new DeliveryCenter("Minya Hub");
+            DeliveryAddress standardAddress = new DeliveryAddress("Cairo", "Tahrir St", 42);
+            StandardShipment standardShipment = new StandardShipment("SH001", "Books", 3.5, 40M, standardAddress);
         }
     }
 }
