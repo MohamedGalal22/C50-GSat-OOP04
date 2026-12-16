@@ -69,6 +69,11 @@ namespace OOPSession04
             DeliveryReport.PrintShipment(standardShipment);
             DeliveryReport.PrintShipment(expressShipment);
             DeliveryReport.PrintShipment(internationalShipment);
+
+            // g. Print the insurance cost of every shipment
+            DeliveryReport.PrintInsurance(standardShipment);
+            DeliveryReport.PrintInsurance(expressShipment);
+            DeliveryReport.PrintInsurance(internationalShipment);
         }
     }
 }
